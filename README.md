@@ -1,6 +1,6 @@
 ## Hi 👋 I'm Ruchi Hashwani
 
-🎯 Aspiring Data Analyst | Python | SQL | Machine Learning Fundamentals  
+🎯 Aspiring Data Analyst | Python | SQL | Machine Learning Fundamentals.  
 🎓 Electronics & Telecommunication Engineering Background  
 
 ---
